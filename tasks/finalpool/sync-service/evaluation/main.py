@@ -9,4 +9,4 @@ if __name__ == '__main__':
     if result:
         print('Evaluation passed')
     else:
-        print('Evaluation failed')n
+        print('Evaluation failed')
